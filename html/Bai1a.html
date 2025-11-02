@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Học kỳ quân đội hè 2022</title>
+	<link rel="stylesheet" href='../css/bootstrap.min.css'>
+	<script src='../js/jquery-3.7.1.min.js'></script>
+	<script src="../js/bootstrap.min.js"></script>
+    <script src="../js/Bai1a.js"></script>
+</head>
+<body>
+
+<div class="container border border-primary mt-3">
+  <div class="row">
+    <div class="col-12">
+      <img src="../images/website.png" alt="banner" class="w-100">
+    </div>
+  </div>
+
+  <div class="row mt-2">
+    <div class="col-12">
+      <nav class="navbar navbar-expand navbar-light bg-light">
+        <div class="container-fluid">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link text-primary" href="#">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link text-primary" href="#" data-bs-toggle="modal" data-bs-target="#modalDangKy">Đăng ký</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+	<div class="row">
+
+		<div class="col-12">
+			<div class="text-center fs-1">LIST OF MEMBERS</div>
+		</div>
+
+		</div>
+
+  <div class="row mt-3 mb-4">
+    <div class="col-12">
+      <table class="table table-bordered">
+        <thead class="table-light text-center">
+          <tr>
+            <th>STT</th>
+            <th>Họ và tên</th>
+            <th>Giới tính</th>
+            <th>Số điện thoại</th>
+            <th>Ngày sinh</th>
+            <th>Địa chỉ</th>
+            <th>Khóa học</th>
+            <th>Học phí</th>
+          </tr>
+        </thead>
+        <tbody id="tb"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="modalDangKy" class="modal fade" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header justify-content-center fs-4 fw-bold">THÔNG TIN HỌC VIÊN</div>
+      <div class="modal-body">
+        <form id="frmHocVien" class="ps-5 pe-5">
+
+          <div class="row mb-3">
+            <div class="col-4"><label for="txtHoTen">Họ và tên *</label></div>
+            <div class="col-8"><input class="form-control" id="txtHoTen" required></div>
+            <span id="erHoTen" class="text-danger ps-5"></span>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-4"><label>Giới tính *</label></div>
+            <div class="col-8">
+              <input type="radio" name="gender" value="Nam" checked> Nam
+              <input type="radio" name="gender" value="Nữ" class="ms-3"> Nữ
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-4"><label for="txtSDT">Số điện thoại *</label></div>
+            <div class="col-8"><input class="form-control" id="txtSDT" placeholder="VD: 090-123456" required></div>
+            <span id="erSDT" class="text-danger ps-5"></span>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-4"><label for="txtNgaySinh">Ngày sinh *</label></div>
+            <div class="col-8"><input class="form-control" type="date" id="txtNgaySinh" required></div>
+            <span id="erNgaySinh" class="text-danger ps-5"></span>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-4"><label for="txtDiaChi">Địa chỉ *</label></div>
+            <div class="col-8"><input class="form-control" id="txtDiaChi" required></div>
+            <span id="erDiaChi" class="text-danger ps-5"></span>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-4"><label for="selKhoaHoc">Khóa học *</label></div>
+            <div class="col-8">
+              <select id="selKhoaHoc" class="form-select">
+                <option value="">-- Chọn khóa học --</option>
+                <option value="2 tuần">2 tuần</option>
+                <option value="4 tuần">4 tuần</option>
+                <option value="6 tuần">6 tuần</option>
+              </select>
+            </div>
+            <span id="erKhoa" class="text-danger ps-5"></span>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-4"><label for="txtHocPhi">Học phí *</label></div>
+            <div class="col-8"><input class="form-control" id="txtHocPhi" readonly></div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-4"><label for="img">Ảnh đại diện *</label></div>
+            <div class="col-8"><input class="form-control" type="file" id="img" accept=".jpg,.png,.gif"></div>
+            <span id="erImg" class="text-danger ps-5"></span>
+          </div>
+
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button id="btnLuu" class="btn btn-success w-100">Lưu</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+</script>
+</body>
+</html>
